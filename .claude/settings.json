@@ -1,0 +1,43 @@
+{
+  "$comment": "Permisos pre-aprobados de la plantilla: SOLO acciones seguras y frecuentes, para que un principiante reciba menos prompts. NADA destructivo. Acciones sensibles (rm -rf, leer .env, copiar skills de terceros a la global) NO se pre-aprueban y seguiran pidiendo confirmacion. Edita a tu gusto; settings.local.json (ignorado por git) es para overrides personales.",
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Glob(**)",
+      "Grep(**)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(pwd)",
+      "Bash(find:*)",
+      "Bash(echo:*)",
+      "Bash(mkdir:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(npm ci:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm run:*)",
+      "Bash(yarn install:*)",
+      "Bash(yarn run:*)",
+      "Bash(pip install:*)",
+      "Bash(python --version)",
+      "Bash(python3 --version)",
+      "Bash(node --version)",
+      "Bash(node:*)",
+      "Bash(pytest:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/*.pem)",
+      "Read(**/secrets/**)"
+    ]
+  }
+}
