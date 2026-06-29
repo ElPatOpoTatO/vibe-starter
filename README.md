@@ -5,16 +5,21 @@ pages, herramientas) con Claude Code — pensada para que incluso usuarios princ
 y la conviertan en un proyecto real, sin saber prompts ni términos técnicos.
 
 ## ⚡ Instalación rápida (para un usuario nuevo)
-¿Es tu primera vez? **Abre Claude Code y pega este prompt** (lo descarga a tu Escritorio por defecto):
+¿Es tu primera vez? **Abre Claude Code y pega este prompt:**
 
 ```
 Quiero arrancar un proyecto nuevo con la plantilla vibe-starter.
-1. Pregúntame primero: "¿Cómo quieres llamar a tu proyecto?" (si solo doy Enter, usa "mi-proyecto").
-2. Clona https://github.com/ElPatOpoTatO/vibe-starter en mi Escritorio con ese nombre de carpeta.
-3. Entra a la carpeta, borra su carpeta .git (para empezar limpio), lee START-HERE.md
-   y arranca el ritual de inicio (project-kickoff) para sacar mi idea.
+1. Pregúntame dos cosas (si solo doy Enter, usa los valores por defecto):
+   - "¿Dónde quieres el proyecto?" (por defecto: mi Escritorio)
+   - "¿Cómo quieres llamar a la carpeta?" (por defecto: mi-proyecto)
+2. Descarga la plantilla con: git clone https://github.com/ElPatOpoTatO/vibe-starter
+   y duplícala en la ubicación elegida dentro de una carpeta nueva con el nombre elegido.
+3. Borra la carpeta .git de la copia (para empezar limpio), entra a la carpeta,
+   lee START-HERE.md y arranca el ritual de inicio (project-kickoff) para sacar mi idea.
 ```
 
+> Resumen: te preguntará **dónde** y **con qué nombre**; si das Enter a todo, queda en
+> `Escritorio/mi-proyecto`.
 > ¿No tienes `git`? El README te dice cómo instalarlo (sección "Lo que tienes que hacer TÚ manualmente").
 
 ## Cómo se usa (si ya la tienes descargada)
