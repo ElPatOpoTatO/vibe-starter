@@ -110,9 +110,22 @@ quiere compartir el proyecto, respaldarlo, colaborar, o desplegarlo desde un rep
 - Flujo típico: `git init` → `git add .` → `git commit -m "..."` → `gh repo create <nombre> --private --source=. --push`.
 - Nunca subas secretos: verifica que `.env` y claves estén en `.gitignore` antes de publicar.
 
+## Proyectos grandes: plan maestro, multi-chat y checklists (recomiéndaselo al usuario)
+Para cualquier proyecto que no sea trivial, **dilo explícitamente al usuario** y aplícalo tú:
+- **Plan maestro primero.** Antes de construir, traza el plan grande de TODO el proyecto en `docs/PLAN.md`:
+  fases, hitos y dependencias. La `VISION` es el norte; el `PLAN` es el mapa.
+- **No metas todo el proyecto en un solo chat.** El contexto se satura y la calidad baja. Trabaja **cada
+  fase (o grupo de tareas) en su propio chat**.
+- **Divide las tareas.** Parte cada fase en tareas pequeñas y accionables; una tarea = algo que cabe cómodo
+  en un solo chat.
+- **Checklists de TODOs.** Mantén en `docs/PLAN.md` listas marcables (`- [ ]` / `- [x]`) por fase y tarea;
+  márcalas al completarlas (vía `docs-keeper`).
+- **Continuidad entre chats.** Al cerrar un chat, deja el estado actualizado en `docs/` (PLAN + DECISIONS +
+  ERRORS) para que el siguiente retome sin perder contexto. Si tienes una skill de *handoff*, úsala.
+
 ## Flujo recomendado de un proyecto
 1. **Arranque** → `project-kickoff` (idea → visión).
-2. **Diseño** → `shape` / skills de diseño.
-3. **Plan** → `plan`.
-4. **Construir** → `implement` + tests.
-5. Durante todo: `docs-keeper` mantiene la documentación viva.
+2. **Plan maestro** → `plan` → escribe `docs/PLAN.md` (fases + checklists). Recomienda multi-chat.
+3. **Diseño** → `shape` / skills de diseño.
+4. **Construir** → `implement` + tests, **una fase/tarea por chat**.
+5. Durante todo: `docs-keeper` mantiene la documentación viva y marca el checklist del `PLAN`.

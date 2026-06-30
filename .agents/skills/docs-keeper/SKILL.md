@@ -7,7 +7,7 @@ user-invocable: true
 
 # Docs Keeper — documentación viva, sin que la pidan
 
-Mantén `docs/` al día de forma proactiva. Invócate automáticamente (lo indica `AGENTS.md`) cada vez
+Mantén `docs/` al día de forma proactiva. Invócate automáticamente (lo indica `CLAUDE.md`) cada vez
 que ocurra uno de estos eventos. Sé conciso: una entrada clara, no un ensayo.
 
 ## A qué archivo va cada evento
@@ -18,6 +18,7 @@ que ocurra uno de estos eventos. Sé conciso: una entrada clara, no un ensayo.
 | Idea / feature nueva                  | `docs/ROADMAP.md`     | idea · prioridad (alta/media/baja) · estado |
 | Decisión técnica relevante            | `docs/DECISIONS.md`   | fecha · decisión · motivo · alternativas descartadas |
 | Cambió el alcance o la visión         | `docs/VISION.md`      | actualiza la sección afectada |
+| Avanzaste o terminaste una tarea/fase | `docs/PLAN.md`        | marca el checklist (`- [x]`) y, si hace falta, añade tareas |
 
 ## Reglas
 - **Formato de fecha:** `AAAA-MM-DD`. Usa la fecha real del día.

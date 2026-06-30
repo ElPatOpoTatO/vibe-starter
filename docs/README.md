@@ -6,6 +6,7 @@ pero tú también puedes editarla cuando quieras.
 | Archivo | Para qué sirve |
 |---------|----------------|
 | [`VISION.md`](VISION.md) | Qué es el proyecto, para quién, alcance y qué significa el éxito. **Es el norte.** |
+| [`PLAN.md`](PLAN.md) | Plan maestro por fases con checklists. **Es el mapa.** Trabaja cada fase en su propio chat. |
 | [`ROADMAP.md`](ROADMAP.md) | Cosas por agregar / backlog priorizado. |
 | [`ERRORS-FIXES.md`](ERRORS-FIXES.md) | Errores encontrados y cómo se corrigieron. |
 | [`DECISIONS.md`](DECISIONS.md) | Decisiones tomadas y por qué (incluye skills instaladas). |
