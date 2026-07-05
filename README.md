@@ -24,8 +24,10 @@ Quiero arrancar un proyecto nuevo con la plantilla vibe-starter.
 
 ## Cómo se usa (si ya la tienes descargada)
 1. **Copia** esta carpeta a donde quieras (es la plantilla; cada copia = un proyecto nuevo).
-2. Abre Claude Code dentro de la copia.
-3. Sigue [`START-HERE.md`](START-HERE.md): escribe tu idea y deja que el arranque haga el resto.
+2. **Borra la carpeta oculta `.git` de la copia** (o pídeselo a Claude al abrir). Esto desconecta tu
+   proyecto del GitHub de la plantilla: cada proyecto debe tener **su propio** historial y su propio repo.
+3. Abre Claude Code dentro de la copia.
+4. Sigue [`START-HERE.md`](START-HERE.md): escribe tu idea y deja que el arranque haga el resto.
 
 ## Qué incluye
 ```
@@ -84,6 +86,9 @@ Claude hace casi todo solo, pero estas cosas dependen de ti (Claude no puede o n
    - **¿Necesitas GitHub?** No para trabajar día a día. Solo cuando quieras **compartir** la plantilla,
      **respaldarla** en la nube, o **colaborar** con alguien. Si llega ese momento, **pídeselo a Claude**
      y él lo configura (te preguntará si lo quieres *público* —lo ve todo el mundo— o *privado* —solo tú—).
+   - **Ojo: cada proyecto va en SU PROPIO repo.** Si tu copia todavía quedó conectada al GitHub de la
+     plantilla (`vibe-starter`), Claude la desvinculará automáticamente antes de subir nada — el trabajo
+     de un proyecto nunca debe subirse al repo de la plantilla.
    - **Antes necesitas tener git instalado.** Compruébalo escribiendo en la terminal: `git --version`.
      Si dice un número de versión, ya lo tienes. Si dice "no se reconoce", instálalo:
      - **Windows:** descarga desde [git-scm.com/download/win](https://git-scm.com/download/win) y dale

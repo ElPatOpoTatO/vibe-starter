@@ -22,3 +22,5 @@
 Escribe: `/project-kickoff`
 
 > Esta carpeta es una **plantilla**: cópiala donde quieras y empieza un proyecto nuevo cada vez.
+> Cada copia debe quedar **desconectada del GitHub de la plantilla** (Claude lo comprueba y lo hace por ti);
+> si tu proyecto necesita GitHub algún día, tendrá el suyo propio.

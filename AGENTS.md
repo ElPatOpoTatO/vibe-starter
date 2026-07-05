@@ -105,6 +105,11 @@ Las skills son la razón de ser de esta plantilla. **Úsalas de forma agresiva y
 ## Subir a GitHub (solo si hace falta)
 GitHub no es obligatorio para trabajar. Ofrécelo y configúralo **solo cuando sea necesario**: el usuario
 quiere compartir el proyecto, respaldarlo, colaborar, o desplegarlo desde un repo.
+- **Guardarraíl anti-plantilla (revísalo ANTES de cualquier commit/push):** cada copia de esta carpeta nace
+  de la plantilla `vibe-starter` y puede conservar su `.git`. Corre `git remote -v`; si `origin` apunta al
+  repo de la plantilla (`.../vibe-starter`), desvíncalo con `git remote remove origin` y ofrece al usuario
+  empezar historial limpio (borrar `.git` + `git init`). **Cada proyecto usa SU PROPIO repositorio; jamás
+  subas trabajo de un proyecto al GitHub de vibe-starter.**
 - Antes: confirma con el usuario si lo quiere **público o privado** (decisión suya).
 - Requisitos: `git` y `gh` (GitHub CLI) instalados y `gh auth status` con sesión iniciada. Si falta `git`
   o `gh`, **explica al usuario cómo instalarlos** (no lo asumas) — ver README, sección de pasos manuales.
